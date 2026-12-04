@@ -3,6 +3,7 @@
 # 嗨古典 Android APP
 
 ![hi-classic](https://github.com/fineyear516-lgtm/hi-classic/blob/main/hero.png)
+We play the classic only. —— 只播经典。
 一个中文优先、可续播、可纯听的古典音乐电台 / 资讯应用，同时提供原生 Android APP 与网页 PWA 两种形态。
 A Chinese-first classical music radio & news app with resume playback and a pure-listening mode — available as both a native Android app and a web PWA.
 Android
