@@ -2,7 +2,7 @@
 嗨古典 Android APP - 中国古典音乐电台/资讯产品
 # 嗨古典 Android APP
 
-![hi-classic](https://github.com/fineyear516/hi-classic/raw/main/assets/hero.png)
+![hi-classic](https://github.com/fineyear516-lgtm/hi-classic/blob/main/hero.png)
 
 ## 📱 什么是嗨古典
 一个**中国古典音乐优先、可续播、可纯听**的古典音乐电台/资讯产品。旨在提供流畅的收听体验，支持首启默认经典947，和“古典随心听”模式。
